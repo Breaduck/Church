@@ -1,54 +1,37 @@
-# 일반 검색엔진: 사이트 전체 허용 (관리자/API 제외)
+# 정다운교회 (https://friendlychurch.kr)
+# 검색엔진(구글·네이버·다음·빙 등): 사이트 전체 허용 (관리자/API 제외)
 User-agent: *
 Disallow: /admin/
 Disallow: /api/
-Disallow: /.well-known/
 Allow: /
 
-# ── AI 학습/스크래핑 크롤러 차단 ──
-# (Cloudflare AI Labyrinth와 함께 콘텐츠 무단 학습을 막습니다)
-User-agent: GPTBot
-Disallow: /
+# 네이버 검색로봇
+User-agent: Yeti
+Disallow: /admin/
+Disallow: /api/
+Allow: /
 
+# ── AI 검색·답변 봇: 허용 ──
+# ChatGPT 검색, Perplexity, Claude 등이 교회 정보를 답변에 인용·추천할 수 있도록 허용합니다.
 User-agent: OAI-SearchBot
-Disallow: /
-
 User-agent: ChatGPT-User
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
 User-agent: PerplexityBot
-Disallow: /
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Disallow: /admin/
+Disallow: /api/
+Allow: /
 
+# ── 무단 수집·대량 스크래핑 크롤러: 차단 ──
+User-agent: CCBot
 User-agent: Bytespider
-Disallow: /
-
 User-agent: Amazonbot
-Disallow: /
-
 User-agent: FacebookBot
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
 User-agent: Meta-ExternalAgent
-Disallow: /
-
 User-agent: cohere-ai
 Disallow: /
 

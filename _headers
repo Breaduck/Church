@@ -20,3 +20,13 @@
 
 /admin/*
   X-Robots-Tag: noindex, nofollow
+
+# 미리보기 주소(pages.dev)는 검색에 중복 노출되지 않도록 색인 제외
+https://church.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:branch.church.pages.dev/*
+  X-Robots-Tag: noindex
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

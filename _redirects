@@ -1,0 +1,11 @@
+# 예전 하위 페이지(현재 디자인과 맞지 않는 구버전) → 홈의 해당 섹션으로 영구 이동
+/about /#intro 301
+/about.html /#intro 301
+/worship /#week 301
+/worship.html /#week 301
+/sermons /#week 301
+/sermons.html /#week 301
+/ministry /#ministry 301
+/ministry.html /#ministry 301
+/visit /#contact 301
+/visit.html /#contact 301

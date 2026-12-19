@@ -197,7 +197,7 @@
         let media = '';
         const imgs = getImages(item);
         if (imgs.length) {
-          const img = `<img src="${escapeHtml(imgs[0])}" alt="" loading="lazy"${posAttr(item, imgs[0])} />`;
+          const img = `<img src="${escapeHtml(imgs[0])}" alt="${escapeHtml(item.title || '')}" loading="lazy"${posAttr(item, imgs[0])} />`;
           const play = item.video ? `<span class="news-play"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M8 5v14l11-7z"/></svg></span>` : '';
           const count = imgs.length > 1 ? `<span class="news-img-count">${imgs.length}</span>` : '';
           media = `<div class="news-img">${img}${play}${count}</div>`;
