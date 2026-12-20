@@ -520,10 +520,6 @@ body { font-size: 17px; }
 #giving-missions .devotion-item:last-child { flex: 1; }
 .giving-heading { white-space: nowrap; }
 
-/* 자주 묻는 질문 */
-.faq-block { max-width: 860px; margin: 0 auto; }
-.faq-section .devotion-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-
 .devotion-item {
   background: var(--white);
   border-radius: 10px;
